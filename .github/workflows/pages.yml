@@ -25,10 +25,12 @@ jobs:
         uses: actions/checkout@v6
       - name: Set up GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Prepare the current public pages
+        run: sh scripts/build-public-site.sh "$RUNNER_TEMP/equipotentiallab-public"
       - name: Upload public website files
         uses: actions/upload-pages-artifact@v4
         with:
-          path: dist
+          path: ${{ runner.temp }}/equipotentiallab-public
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4

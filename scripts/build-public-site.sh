@@ -1,0 +1,20 @@
+#!/bin/sh
+set -eu
+
+repo_root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+dist_dir="$repo_root/dist"
+output_dir=${1:-"$repo_root/.site-preview"}
+
+if [ "$output_dir" = "$repo_root" ] || [ "$output_dir" = "$dist_dir" ]; then
+  echo "Choose a separate output directory for the selected public pages." >&2
+  exit 1
+fi
+
+rm -rf -- "$output_dir"
+mkdir -p "$output_dir/assets/brand"
+cp "$dist_dir/index.html" "$dist_dir/global-challenge.html" "$dist_dir/home-vision.css" "$dist_dir/global-challenge.css" "$output_dir/"
+cp "$dist_dir/assets/brand/equipotentiallab-mark-deck.jpg" "$output_dir/assets/brand/"
+cp "$dist_dir/assets/earth-hero.png" "$output_dir/assets/"
+cp "$dist_dir/assets/physics-nuclear-fusion.jpg" "$dist_dir/assets/physics-quantum-computing.jpg" "$dist_dir/assets/physics-semiconductors.jpg" "$dist_dir/assets/physics-ai-computing.jpg" "$dist_dir/assets/physics-aviation.jpg" "$dist_dir/assets/physics-space-exploration.jpg" "$output_dir/assets/"
+
+echo "Prepared the homepage and Global Challenge page in $output_dir"
