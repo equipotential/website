@@ -1,10 +1,10 @@
 # Equipotential Lab website
 
-The public website for Equipotential Lab LLC. The current public site has two pages: a cover homepage and a Global Challenge page explaining the physics problems the lab aims to address. Other page files are retained in `dist/` but excluded from the published site for now.
+The public website for Equipotential Lab LLC. The current public site has a cover homepage, a Global Challenge page, a Human Space Exploration overview, and separate pages for TASC, lunar habitat siting, and lunar AI/data center research. Other legacy pages are retained in `dist/` but excluded from the published site for now.
 
 ## Preview locally
 
-Build the two current public pages and serve them locally:
+Build the current public pages and serve them locally:
 
 ```sh
 sh scripts/build-public-site.sh .site-preview
@@ -16,8 +16,10 @@ Open <http://localhost:4173>. No package installation or build is needed.
 ## Edit
 
 - `dist/index.html` and `dist/home-vision.css`: deck-inspired cover homepage using the actual deck logo and Earth visual. The only call to action opens the Global Challenge page.
-- `dist/global-challenge.html` and `dist/global-challenge.css`: physics challenge areas and their deck images. The Human Space Exploration card expands to show TASC, lunar colony habitat siting, and lunar colony AI and data center directions.
-- `scripts/build-public-site.sh`: stages only the homepage, Global Challenge page, and their required assets. The GitHub Pages workflow publishes this staged directory, leaving the other pages out of the live site.
+- `dist/global-challenge.html` and `dist/global-challenge.css`: physics challenge areas and their deck images. The Human Space Exploration panel links to its overview page.
+- `dist/human-space-exploration.html`: overview with separate links to the TASC, lunar habitat siting, and lunar AI/data center pages.
+- `dist/tasc.html`, `dist/lunar-habitat-siting.html`, and `dist/lunar-ai-data-center.html`: separate research pages.
+- `scripts/build-public-site.sh`: stages only the current public pages and their required assets. The GitHub Pages workflow publishes this staged directory, leaving unrelated legacy pages out of the live site.
 - `dist/assets/physics-*.jpg`: image crops taken from the pitch deck’s Global Challenge slide.
 
 ## Company logo
