@@ -1,6 +1,6 @@
 # Equipotential Lab website
 
-The public website for Equipotential Lab LLC. The current public site has a cover homepage, a Global Challenge page, a Human Space Exploration overview, and separate pages for TASC, lunar habitat siting, and lunar AI/data center research. Other legacy pages are retained in `dist/` but excluded from the published site for now.
+The public website for Equipotential Lab LLC. The current public site has a cover homepage, a Global Challenge page, and a Human Space Exploration page with in-page tabs for TASC, lunar habitat siting, and lunar AI/data center research. Other legacy and detail-page files are retained in `dist/` but excluded from the published site for now.
 
 ## Preview locally
 
@@ -17,8 +17,7 @@ Open <http://localhost:4173>. No package installation or build is needed.
 
 - `dist/index.html` and `dist/home-vision.css`: deck-inspired cover homepage using the actual deck logo and Earth visual. The only call to action opens the Global Challenge page.
 - `dist/global-challenge.html` and `dist/global-challenge.css`: physics challenge areas and their deck images. The Human Space Exploration panel links to its overview page.
-- `dist/human-space-exploration.html` and `dist/space-topics.js`: overview with on-screen tabs for TASC, lunar habitat siting, and lunar AI/data center. Each tab switches the overview panel in place and links to its full page.
-- `dist/tasc.html`, `dist/lunar-habitat-siting.html`, and `dist/lunar-ai-data-center.html`: separate research pages.
+- `dist/human-space-exploration.html`, `dist/topic-pages.css`, and `dist/space-topics.js`: on-screen tabs for TASC, lunar habitat siting, and lunar AI/data center. Each tab switches a raised in-page panel containing the full topic content.
 - `scripts/build-public-site.sh`: stages only the current public pages and their required assets. The GitHub Pages workflow publishes this staged directory, leaving unrelated legacy pages out of the live site.
 - `dist/assets/physics-*.jpg`: image crops taken from the pitch deck’s Global Challenge slide.
 
