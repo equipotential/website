@@ -26,9 +26,9 @@ The current public pages use the layered blue terrain mark and `equipotentiallab
 
 - `dist/assets/brand/equipotentiallab-mark-deck.jpg`: layered blue mark extracted from the pitch deck cover.
 - `dist/assets/brand/logo.png`: earlier transparent layered terrain logo.
+- `dist/favicon.ico`: current layered logo at the root favicon path, also referenced by both public pages.
 - `dist/assets/brand/logo-dark.svg` and `logo-dark.png`: transparent light logo for dark backgrounds.
 - `dist/assets/brand/mark.svg` and `mark.png`: standalone blue monogram.
-- `dist/assets/brand/favicon.svg`: simplified mark for browser tabs.
 
 Primary blue: `#2c43ed`. Ink: `#20251f`. Light background: `#f5f6f2`. Light blue on dark backgrounds: `#b4c4ff`. Keep clear space around the mark of at least one quarter of its width. SVG wordmarks use Arial/Helvetica; the PNG exports preserve the rendered appearance without requiring fonts.
 
