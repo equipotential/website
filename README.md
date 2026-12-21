@@ -30,7 +30,7 @@ Open <http://localhost:4173>. No package installation or build is needed.
 
 The contour monogram combines nested open curves with a shared horizontal line to suggest an **e**, equal potential, and a common reference. The wordmark uses a bold company name with a lighter `lab`.
 
-- `dist/assets/brand/logo.svg` and `logo.png`: transparent logo for light backgrounds.
+- `dist/assets/brand/logo.png`: transparent layered terrain logo used across the site.
 - `dist/assets/brand/logo-dark.svg` and `logo-dark.png`: transparent light logo for dark backgrounds.
 - `dist/assets/brand/mark.svg` and `mark.png`: standalone blue monogram.
 - `dist/assets/brand/favicon.svg`: simplified mark for browser tabs.
