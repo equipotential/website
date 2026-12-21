@@ -14,12 +14,27 @@
   <header class="topic-header"><a class="topic-brand" href="./" aria-label="Equipotential Lab home"><img src="./assets/brand/equipotentiallab-mark-deck.jpg" alt="" width="408" height="323"><span>equipotentiallab.</span></a><a class="topic-back" href="./global-challenge.html"><span aria-hidden="true">↖</span>Global Challenge</a></header>
   <main id="main" class="topic-main">
     <section class="topic-intro"><p class="topic-eyebrow">RESEARCH AREA / HUMAN SPACE EXPLORATION</p><h1>Physics for living and working beyond Earth.</h1><p>From spacecraft charging to lunar habitats and computing infrastructure, human space exploration brings difficult physics problems together. Our first research technology is TASC; the lunar colony topics show where this work can grow.</p></section>
-    <nav class="topic-tabs" aria-label="Human space exploration research topics">
-      <a class="topic-tab" href="./tasc.html"><span class="tab-number">01</span><span class="tab-copy"><small>OUR FIRST RESEARCH TECHNOLOGY</small><strong>TASC</strong><em>Spacecraft modeling &amp; charging</em></span><span class="tab-arrow" aria-hidden="true">↗</span></a>
-      <a class="topic-tab" href="./lunar-habitat-siting.html"><span class="tab-number">02</span><span class="tab-copy"><small>RESEARCH DIRECTION</small><strong>Lunar colony habitat siting</strong><em>Physics-informed site questions</em></span><span class="tab-arrow" aria-hidden="true">↗</span></a>
-      <a class="topic-tab" href="./lunar-ai-data-center.html"><span class="tab-number">03</span><span class="tab-copy"><small>RESEARCH DIRECTION</small><strong>Lunar colony AI &amp; data center</strong><em>Computing infrastructure on the Moon</em></span><span class="tab-arrow" aria-hidden="true">↗</span></a>
-    </nav>
+    <section class="topic-interface" aria-label="Human space exploration research topics">
+      <div class="topic-tabs" role="tablist" aria-label="Choose a research topic">
+        <button class="topic-tab" id="tab-tasc" type="button" role="tab" aria-selected="true" aria-controls="panel-tasc"><span class="tab-number">01</span><span class="tab-copy"><small>OUR FIRST RESEARCH TECHNOLOGY</small><strong>TASC</strong><em>Spacecraft modeling &amp; charging</em></span></button>
+        <button class="topic-tab" id="tab-habitat" type="button" role="tab" aria-selected="false" aria-controls="panel-habitat" tabindex="-1"><span class="tab-number">02</span><span class="tab-copy"><small>RESEARCH DIRECTION</small><strong>Lunar colony habitat siting</strong><em>Physics-informed site questions</em></span></button>
+        <button class="topic-tab" id="tab-lunar-ai" type="button" role="tab" aria-selected="false" aria-controls="panel-lunar-ai" tabindex="-1"><span class="tab-number">03</span><span class="tab-copy"><small>RESEARCH DIRECTION</small><strong>Lunar colony AI &amp; data center</strong><em>Computing infrastructure on the Moon</em></span></button>
+      </div>
+      <section class="topic-panel" id="panel-tasc" role="tabpanel" aria-labelledby="tab-tasc" tabindex="0">
+        <img src="./assets/tasc-charging-results-2026-11-13.png" alt="TASC 3D surface potential results on a lunar lander model">
+        <div class="topic-panel-copy"><p class="topic-label">OUR FIRST RESEARCH TECHNOLOGY</p><h2>TASC</h2><p>AI-assisted spacecraft modeling and charging analysis in a connected engineering research workflow. TASC is our starting point for applying scientific AI to human space exploration.</p><a class="topic-cta" href="./tasc.html">Open the TASC page <span aria-hidden="true">↗</span></a></div>
+      </section>
+      <section class="topic-panel" id="panel-habitat" role="tabpanel" aria-labelledby="tab-habitat" tabindex="0" hidden>
+        <img src="./assets/physics-space-exploration.jpg" alt="Lunar lander and astronaut on the Moon">
+        <div class="topic-panel-copy"><p class="topic-label">RESEARCH DIRECTION</p><h2>Lunar colony habitat siting</h2><p>Study how terrain, sunlight, thermal conditions, radiation exposure, and access to resources shape candidate habitat locations.</p><a class="topic-cta" href="./lunar-habitat-siting.html">Open the habitat siting page <span aria-hidden="true">↗</span></a></div>
+      </section>
+      <section class="topic-panel" id="panel-lunar-ai" role="tabpanel" aria-labelledby="tab-lunar-ai" tabindex="0" hidden>
+        <img src="./assets/physics-ai-computing.jpg" alt="Rows of servers inside an AI computing data center">
+        <div class="topic-panel-copy"><p class="topic-label">RESEARCH DIRECTION</p><h2>Lunar colony AI &amp; data center</h2><p>Explore the physics and infrastructure needs of AI and scientific computing on the Moon, including power, heat rejection, radiation protection, and autonomous operation.</p><a class="topic-cta" href="./lunar-ai-data-center.html">Open the lunar computing page <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </section>
   </main>
   <footer class="topic-footer"><a href="./">Equipotential Lab</a><span>AI-Driven Physics Research Laboratory</span><span>© 2026 Equipotential Lab LLC</span></footer>
+  <script src="./space-topics.js" defer></script>
 </body>
 </html>

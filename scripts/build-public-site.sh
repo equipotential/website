@@ -12,7 +12,7 @@ fi
 
 rm -rf -- "$output_dir"
 mkdir -p "$output_dir/assets/brand"
-cp "$dist_dir/index.html" "$dist_dir/global-challenge.html" "$dist_dir/human-space-exploration.html" "$dist_dir/tasc.html" "$dist_dir/lunar-habitat-siting.html" "$dist_dir/lunar-ai-data-center.html" "$dist_dir/home-vision.css" "$dist_dir/global-challenge.css" "$dist_dir/topic-pages.css" "$output_dir/"
+cp "$dist_dir/index.html" "$dist_dir/global-challenge.html" "$dist_dir/human-space-exploration.html" "$dist_dir/tasc.html" "$dist_dir/lunar-habitat-siting.html" "$dist_dir/lunar-ai-data-center.html" "$dist_dir/home-vision.css" "$dist_dir/global-challenge.css" "$dist_dir/topic-pages.css" "$dist_dir/space-topics.js" "$output_dir/"
 cp "$dist_dir/assets/brand/equipotentiallab-mark-deck.jpg" "$dist_dir/assets/brand/logo.png" "$output_dir/assets/brand/"
 cp "$dist_dir/favicon.ico" "$output_dir/favicon.ico"
 cp "$dist_dir/assets/earth-hero.png" "$output_dir/assets/"

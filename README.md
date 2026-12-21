@@ -17,7 +17,7 @@ Open <http://localhost:4173>. No package installation or build is needed.
 
 - `dist/index.html` and `dist/home-vision.css`: deck-inspired cover homepage using the actual deck logo and Earth visual. The only call to action opens the Global Challenge page.
 - `dist/global-challenge.html` and `dist/global-challenge.css`: physics challenge areas and their deck images. The Human Space Exploration panel links to its overview page.
-- `dist/human-space-exploration.html`: overview with separate links to the TASC, lunar habitat siting, and lunar AI/data center pages.
+- `dist/human-space-exploration.html` and `dist/space-topics.js`: overview with on-screen tabs for TASC, lunar habitat siting, and lunar AI/data center. Each tab switches the overview panel in place and links to its full page.
 - `dist/tasc.html`, `dist/lunar-habitat-siting.html`, and `dist/lunar-ai-data-center.html`: separate research pages.
 - `scripts/build-public-site.sh`: stages only the current public pages and their required assets. The GitHub Pages workflow publishes this staged directory, leaving unrelated legacy pages out of the live site.
 - `dist/assets/physics-*.jpg`: image crops taken from the pitch deck’s Global Challenge slide.
