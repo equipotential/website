@@ -22,7 +22,7 @@ Open <http://localhost:4173>. No package installation or build is needed.
 - `dist/assets/physics-*.jpg`: image crops taken from the pitch deck’s Global Challenge slide.
 - `dist/assets/tasc-workspace-2026-12-20.png`: the supplied TASC workspace screenshot used in the TASC tab.
 - `dist/assets/tasc-memory-graph-2026-12-21.png`, `dist/assets/tasc-dipole-mesh-2026-12-21.png`, and `dist/assets/tasc-charging-comparison-2026-12-21.png`: supplied TASC research visuals shown below the workspace screenshot.
-- `dist/assets/lunar-habitat-siting-2026-12-21.png`: supplied conceptual lunar colony layout shown in the planning tab.
+- `dist/assets/lunar-colony-planning-v2.png`: redesigned lunar colony concept shown prominently in the planning tab.
 
 ## Company logo
 
