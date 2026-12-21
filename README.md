@@ -20,6 +20,7 @@ Open <http://localhost:4173>. No package installation or build is needed.
 - `dist/human-space-exploration.html`, `dist/topic-pages.css`, and `dist/space-topics.js`: on-screen tabs for TASC, lunar habitat siting, and lunar AI/data center. Each tab switches a raised in-page panel containing the full topic content.
 - `scripts/build-public-site.sh`: stages only the current public pages and their required assets. The GitHub Pages workflow publishes this staged directory, leaving unrelated legacy pages out of the live site.
 - `dist/assets/physics-*.jpg`: image crops taken from the pitch deck’s Global Challenge slide.
+- `dist/assets/tasc-workspace-2026-12-20.png`: the supplied TASC workspace screenshot used in the TASC tab.
 
 ## Company logo
 
