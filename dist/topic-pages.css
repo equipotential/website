@@ -110,6 +110,8 @@ a:focus-visible{outline:3px solid #75dcff;outline-offset:5px}
 .tasc-results-heading .topic-label{margin:0 0 10px;color:#58c8f3;font-size:12px;font-weight:750;letter-spacing:.16em}
 .tasc-result-figure{overflow:hidden;margin:0 8px 14px;border:1px solid rgba(66,196,242,.42);border-radius:10px;background:#f4f7fc}
 .tasc-result-figure img{display:block;width:100%;height:auto;object-fit:contain;background:#f4f7fc}
+.tasc-dipole-figure{display:block;height:auto;min-height:0;max-height:none;overflow:visible}
+.tasc-dipole-figure img{width:100%;height:auto!important;min-height:0;max-height:none!important;aspect-ratio:auto!important;object-fit:contain}
 .tasc-result-figure figcaption{padding:12px 16px;background:#081827;color:#c5d3df;font-size:13px;line-height:1.4}
 .tasc-better-physics{padding-top:clamp(24px,3.3vw,44px)}
 .tasc-risk-heading{padding-top:clamp(26px,3.5vw,48px)}
