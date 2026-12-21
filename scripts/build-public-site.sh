@@ -13,7 +13,7 @@ fi
 rm -rf -- "$output_dir"
 mkdir -p "$output_dir/assets/brand"
 cp "$dist_dir/index.html" "$dist_dir/global-challenge.html" "$dist_dir/home-vision.css" "$dist_dir/global-challenge.css" "$output_dir/"
-cp "$dist_dir/assets/brand/equipotentiallab-mark-deck.jpg" "$output_dir/assets/brand/"
+cp "$dist_dir/assets/brand/equipotentiallab-mark-deck.jpg" "$dist_dir/assets/brand/logo.png" "$output_dir/assets/brand/"
 cp "$dist_dir/assets/earth-hero.png" "$output_dir/assets/"
 cp "$dist_dir/assets/physics-nuclear-fusion.jpg" "$dist_dir/assets/physics-quantum-computing.jpg" "$dist_dir/assets/physics-semiconductors.jpg" "$dist_dir/assets/physics-ai-computing.jpg" "$dist_dir/assets/physics-aviation.jpg" "$dist_dir/assets/physics-space-exploration.jpg" "$output_dir/assets/"
 
