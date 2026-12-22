@@ -23,14 +23,12 @@ main{width:min(1700px,calc(100% - 48px));margin:0 auto}
 .challenge-copy h2,.challenge-card-title{display:block;margin:0 0 5px;color:white;font-size:clamp(18px,1.55vw,25px);font-weight:700;line-height:1.14;letter-spacing:-.025em}
 .challenge-copy p,.challenge-description{display:block;margin:0;color:var(--muted);font-size:clamp(14px,1.1vw,18px);line-height:1.3}
 .space-card{transition:border-color .18s ease,box-shadow .18s ease}
+.space-card:focus-visible{outline:3px solid #75dcff;outline-offset:4px}
 .space-card:hover{border-color:#a0eaff;box-shadow:0 8px 30px rgba(22,177,233,.18)}
 .space-card summary{display:flex;flex:1;min-height:300px;flex-direction:column;cursor:pointer;list-style:none}
 .space-card summary::-webkit-details-marker{display:none}
 .space-card summary>.challenge-photo{flex:none}
 .space-card .challenge-copy{width:100%}
-.expand-label{display:inline-flex;align-items:center;gap:8px;margin-top:10px;color:#63d9ff;font-size:13px;font-weight:700;line-height:1.25}
-.expand-arrow{font-size:17px;transition:transform .18s ease}
-.space-card[open] .expand-arrow{transform:rotate(180deg)}
 .space-topics{padding:2px 18px 18px;background:#061321}
 .topic-kicker{margin:0 0 10px;color:#58d7ff;font-size:10px;font-weight:700;letter-spacing:.16em}
 .space-topics article{padding:12px 0;border-top:1px solid rgba(117,162,190,.26)}
@@ -43,4 +41,4 @@ main{width:min(1700px,calc(100% - 48px));margin:0 auto}
 .challenge-footer a{color:white;font-weight:700}
 @media(max-width:950px){.challenge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.challenge-card,.space-card summary{min-height:285px}.challenge-photo{height:165px}.challenge-intro{padding-top:35px}}
 @media(max-width:620px){.challenge-header{height:68px;padding-inline:17px}.challenge-brand{font-size:17px}.challenge-brand img{width:42px}main{width:calc(100% - 32px)}.challenge-intro{padding:31px 0 22px}.challenge-intro h1{font-size:32px}.challenge-intro>p:last-child{font-size:15px}.challenge-grid{grid-template-columns:1fr;gap:11px}.challenge-card,.space-card summary{min-height:0}.challenge-photo{height:190px}.challenge-copy{padding:13px 15px 15px;min-height:108px}.challenge-copy h2,.challenge-card-title{font-size:20px}.challenge-copy p,.challenge-description{font-size:15px}.space-topics{padding-inline:15px}.challenge-close{margin-top:20px;padding:17px 13px}.challenge-footer{align-items:flex-start;flex-direction:column;gap:9px;padding:18px}}
-@media(prefers-reduced-motion:reduce){.space-card,.expand-arrow{transition:none}}
+@media(prefers-reduced-motion:reduce){.space-card{transition:none}}
