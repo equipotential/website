@@ -4,7 +4,7 @@ const interest = document.getElementById('interest');
 const message = document.getElementById('message');
 
 const inquiryPrompts = {
-  engineering: {
+  commercialization: {
     help: 'Tell us about a use case, product opportunity, or engineering challenge.',
     company: 'Company / organization',
     companyPlaceholder: 'Your company or organization',
@@ -20,14 +20,6 @@ const inquiryPrompts = {
     messageHelp: 'Introduce your organization, describe the opportunity, and tell us where our work could connect.',
     placeholder: 'Tell us about the partnership you have in mind…',
   },
-  investor: {
-    help: 'Introduce yourself and your interest in commercializing AI-driven physics research.',
-    company: 'Firm / affiliation',
-    companyPlaceholder: 'Your firm, affiliation, or independent investor',
-    label: 'Tell us about your interest.',
-    messageHelp: 'Share a short introduction, your investment focus, and what interests you about Equipotential Lab.',
-    placeholder: 'Introduce yourself and what you’d like to discuss…',
-  },
 };
 
 function updateInquiryFields() {
@@ -36,14 +28,14 @@ function updateInquiryFields() {
   document.getElementById('inquiry-help').textContent = prompts.help;
   document.getElementById('company-label').textContent = prompts.company;
   document.getElementById('company').placeholder = prompts.companyPlaceholder;
-  document.getElementById('email-label').textContent = type === 'investor' ? 'Email' : 'Work email';
-  document.getElementById('email').placeholder = type === 'investor' ? 'you@example.com' : 'you@company.com';
+  document.getElementById('email-label').textContent = 'Work email';
+  document.getElementById('email').placeholder = 'you@company.com';
   document.getElementById('message-label').textContent = prompts.label;
   document.getElementById('message-help').textContent = prompts.messageHelp;
   message.placeholder = prompts.placeholder;
-  document.getElementById('interest-field').hidden = type !== 'engineering';
-  interest.disabled = type !== 'engineering';
-  interest.required = type === 'engineering';
+  document.getElementById('interest-field').hidden = type !== 'commercialization';
+  interest.disabled = type !== 'commercialization';
+  interest.required = type === 'commercialization';
 }
 inquiryType.addEventListener('change', updateInquiryFields);
 updateInquiryFields();
