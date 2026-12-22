@@ -5,15 +5,15 @@ const message = document.getElementById('message');
 
 const inquiryPrompts = {
   engineering: {
-    help: 'Tell us about a workflow, product question, or engineering challenge.',
+    help: 'Tell us about a use case, product opportunity, or engineering challenge.',
     company: 'Company / organization',
     companyPlaceholder: 'Your company or organization',
-    label: 'What would you like to improve?',
-    messageHelp: 'Share your current workflow, the challenge, and what a better outcome would look like.',
-    placeholder: 'Tell us a little about your engineering challenge…',
+    label: 'What opportunity or challenge would you like to discuss?',
+    messageHelp: 'Share your use case, commercialization opportunity, or engineering challenge.',
+    placeholder: 'Tell us what you have in mind…',
   },
   partnership: {
-    help: 'Explore collaboration, technology integration, or a shared engineering opportunity.',
+    help: 'Explore a commercial partnership, technology integration, or a shared engineering opportunity.',
     company: 'Company / organization',
     companyPlaceholder: 'Your company or organization',
     label: 'How would you like to collaborate?',
@@ -21,11 +21,11 @@ const inquiryPrompts = {
     placeholder: 'Tell us about the partnership you have in mind…',
   },
   investor: {
-    help: 'Introduce yourself and your interest in Equipotential Lab’s direction.',
+    help: 'Introduce yourself and your interest in commercializing AI-driven physics research.',
     company: 'Firm / affiliation',
     companyPlaceholder: 'Your firm, affiliation, or independent investor',
     label: 'Tell us about your interest.',
-    messageHelp: 'Share a short introduction, your investment focus, and what interests you about AI-accelerated engineering.',
+    messageHelp: 'Share a short introduction, your investment focus, and what interests you about Equipotential Lab.',
     placeholder: 'Introduce yourself and what you’d like to discuss…',
   },
 };

@@ -1,6 +1,6 @@
 # Equipotential Lab website
 
-The public website for Equipotential Lab LLC. The current public site has a cover homepage, a Global Challenge page, and a Human Space Exploration page with in-page tabs for TASC, lunar colony planning, and lunar AI/data center research. Other legacy and detail-page files are retained in `dist/` but excluded from the published site for now.
+The public website for Equipotential Lab LLC. The current public site has a cover homepage, a Global Challenge page, a Human Space Exploration page with in-page tabs for TASC, lunar colony planning, and lunar AI/data center, and a Contact page with an inquiry form. Other legacy and detail-page files are retained in `dist/` but excluded from the published site for now.
 
 ## Preview locally
 
