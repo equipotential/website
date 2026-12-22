@@ -90,6 +90,11 @@ a:focus-visible{outline:3px solid #75dcff;outline-offset:5px}
 .topic-panel-lead{padding:clamp(24px,3.3vw,48px) clamp(22px,3.5vw,52px) 23px}
 .topic-panel-lead h2{color:#fff}
 .topic-panel-lead>p:last-child{color:#c5d3df}
+.tasc-title-row{display:flex;align-items:center;justify-content:space-between;gap:clamp(18px,3vw,42px);margin-bottom:16px}
+.tasc-title-row h2{flex:1;min-width:0;margin:0}
+.tasc-title-row>img{display:block;flex:0 1 280px;width:min(280px,24vw);height:auto;object-fit:contain;border:1px solid rgba(66,196,242,.42);border-radius:6px;background:#071321}
+.topic-panel-lead .tasc-status-copy{display:flex;align-items:center;flex-wrap:wrap;gap:.2em .35em}
+.tasc-status-copy .nasa-logo{display:inline-block;width:58px;height:48px;object-fit:contain;vertical-align:middle}
 .panel-example-grid{padding-bottom:clamp(22px,3vw,40px)}
 .panel-example-grid figure{border-color:rgba(66,196,242,.42);background:#071321}
 .panel-example-grid img{height:auto;aspect-ratio:auto;object-fit:contain;background:#071321}
@@ -121,3 +126,4 @@ a:focus-visible{outline:3px solid #75dcff;outline-offset:5px}
 @media(max-width:620px){.tasc-workspace-shot{margin-inline:14px}.tasc-workspace-shot figcaption{padding:10px 12px;font-size:12px}}
 @media(max-width:620px){.tasc-results{padding-inline:14px}.tasc-results-heading{padding:20px 4px 12px}.tasc-result-figure{margin-inline:0}.tasc-result-figure figcaption{padding:10px 12px;font-size:12px}}
 @media(max-width:900px) and (min-width:621px){.lunar-planning-grid{grid-template-columns:minmax(0,1.35fr) minmax(220px,.8fr)}}
+@media(max-width:700px){.tasc-title-row{align-items:flex-start;flex-direction:column;gap:14px}.tasc-title-row>img{width:min(100%,280px);flex-basis:auto}}
