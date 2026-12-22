@@ -19,6 +19,6 @@ cp "$dist_dir/assets/earth-hero.png" "$output_dir/assets/"
 cp "$dist_dir/assets/physics-nuclear-fusion.jpg" "$dist_dir/assets/physics-quantum-computing.jpg" "$dist_dir/assets/physics-semiconductors.jpg" "$dist_dir/assets/physics-ai-computing.jpg" "$dist_dir/assets/physics-aviation.jpg" "$dist_dir/assets/physics-space-exploration.jpg" "$output_dir/assets/"
 cp "$dist_dir/assets/lunar-colony-planning-v2.png" "$output_dir/assets/"
 cp "$dist_dir/assets/lunar-ai-data-center-2026-12-21.png" "$output_dir/assets/"
-cp "$dist_dir/assets/tasc-workspace-2026-12-20.png" "$dist_dir/assets/tasc-memory-graph-2026-12-21.png" "$output_dir/assets/"
+cp "$dist_dir/assets/tasc-workspace-2026-12-20.png" "$dist_dir/assets/tasc-memory-graph-2026-12-21.png" "$dist_dir/assets/tasc-advanced-numerical-methods-2026-12-22.png" "$output_dir/assets/"
 
 echo "Prepared the current public pages in $output_dir"
